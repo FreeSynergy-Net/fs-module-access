@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "fs-access"
+name = "fs-module-access"
 version = "0.0.0"
