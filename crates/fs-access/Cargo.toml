@@ -1,5 +1,5 @@
 [package]
-name = "fs-access"
+name = "fs-module-access"
 description = "FreeSynergy access: who may see and change what (policy), SCIM provider and OAuth/OIDC for every program."
 version.workspace = true
 edition.workspace = true
